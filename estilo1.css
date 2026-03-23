@@ -1,0 +1,170 @@
+/* --- Estilos Generales --- */
+:root {
+    --primary-color: #e22860; /* Azul suave */
+    --secondary-color: #2c3e50; /* Gris oscuro */
+    --background-color: #f4f7f6; /* Gris muy claro */
+    --form-bg-color: #ffffff; /* Blanco */
+    --border-color: #e0e0e0;
+    --text-color: #333333;
+    
+    /* Fuentes */
+    --main-font: 'Poppins', sans-serif;
+    --italic-font: 'Playfair Display', serif; /* Fuente opcional para la cursiva */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--main-font);
+    background-image: 
+        linear-gradient(135deg, rgba(180, 9, 23, 0.6) 0%, rgba(0, 0, 0, 0.5) 100%), 
+        url(../img/fondologo.png);
+    
+    /* Propiedades añadidas para el fondo */
+    background-position: center;    /* Centra la imagen horizontal y verticalmente */
+    background-repeat: no-repeat;   /* Evita que la imagen se duplique si es pequeña */
+    background-size: cover;         /* Ajusta la imagen para cubrir todo el fondo */
+    background-attachment: fixed;   /* Opcional: mantiene el fondo estático al hacer scroll */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    color: var(--text-color);
+}
+
+/* --- Contenedor del Formulario --- */
+.register-container {
+    background-color: var(--form-bg-color);
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Título "Bonito" (Regístrate) --- */
+.form-title {
+    font-size: 3rem; /* Tamaño grande */
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.form-title em {
+    font-family: var(--italic-font); /* Usa una fuente más elegante para la cursiva */
+    font-style: italic;
+    letter-spacing: -1px; /* Un poco más juntas */
+}
+
+.form-subtitle {
+    text-align: center;
+    font-size: 0.95rem;
+    color: #be1678;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+/* --- Grupos de Entrada --- */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--secondary-color);
+}
+
+/* --- Campos de Entrada (Input, Select) --- */
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-family: var(--main-font);
+    background-color: #fafafa;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+    background-color: #ffffff;
+}
+
+/* --- Estilo para el SELECT (Combobox) --- */
+.input-group select {
+    appearance: none; /* Quita el estilo nativo */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%237f8c8d' d='M10.293 3.293L6 7.586 1.707 3.293A1 1 0 00.293 4.707l5 5a1 1 0 001.414 0l5-5a1 1 0 10-1.414-1.414z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+}
+
+.input-group select:invalid {
+    color: #999; /* Color gris para el placeholder */
+}
+
+/* --- Botón de Registro --- */
+.btn-register {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.btn-register:hover {
+    background-color: #e95de2;
+}
+
+.btn-register:active {
+    transform: scale(0.98); /* Pequeño efecto de clic */
+}
+
+/* --- Texto del Footer --- */
+.footer-text {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #7f8c8d;
+    margin-top: 25px;
+}
+
+.footer-text a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.footer-text a:hover {
+    text-decoration: underline;
+}
+
+/* --- Diseño Responsivo (Pantallas Pequeñas) --- */
+@media (max-width: 480px) {
+    .register-container {
+        padding: 30px 20px;
+    }
+    
+    .form-title {
+        font-size: 2.2rem;
+    }
+}

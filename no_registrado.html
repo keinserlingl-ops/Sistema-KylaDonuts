@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuario no encontrado</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1@500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --accent-color: #e03476; --bg-color: #940c50; } /* Color morado elegante */
+        body { font-family: 'Poppins', sans-serif; background-color: var(--bg-color); display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .alert-card { background: rgb(230, 217, 223); padding: 50px; border-radius: 20px; box-shadow: 0 15px 35px rgba(0,0,0,0.1); text-align: center; max-width: 400px; animation: scaleUp 0.5s ease; }
+        .icon-box { font-size: 50px; color: var(--accent-color); margin-bottom: 20px; }
+        h1 { font-family: 'Playfair Display', serif; font-style: italic; color: #000000; margin-bottom: 10px; }
+        p { color: #000000; margin-bottom: 30px; font-weight: 300; }
+        .btn-action { display: inline-block; padding: 12px 25px; background: var(--accent-color); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; transition: 0.3s; }
+        .btn-action:hover { opacity: 0.9; transform: translateY(-2px); }
+        @keyframes scaleUp { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    </style>
+</head>
+<body>
+    <div class="alert-card">
+        <div class="icon-box">🔍</div>
+        <h1>No te encontramos</h1>
+        <p>Parece que aún no tienes una cuenta con nosotros o los datos son incorrectos.</p>
+        <a href="index.html" class="btn-action">Crear una cuenta</a>
+        <br><br>
+        <a href="login.html" style="color: #000000; text-decoration: none; font-size: 0.8rem;">Volver a intentar</a>
+    </div>
+</body>
+</html>

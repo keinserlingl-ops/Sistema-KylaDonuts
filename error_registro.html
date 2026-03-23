@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuario ya registrado | Kyla Donut's</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --warning-color: #f39c12;
+            --primary-color: #b1006d; /* Color corporativo de Kyla Donut's */
+            --bg-color: #fdffa4;      /* Fondo suave de tu marca */
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .error-card {
+            background: var(--card-bg);
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            max-width: 420px;
+            animation: fadeIn 0.6s ease-out;
+            border: 1px solid rgba(177, 0, 109, 0.1);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .icon-warning {
+            width: 80px;
+            height: 80px;
+            background: #fff8ed;
+            color: var(--warning-color);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 40px;
+            margin: 0 auto 20px;
+            border: 2px solid #fdf2e2;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            color: #2c3e50;
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #7f8c8d;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        b { color: var(--primary-color); }
+
+        .btn-retry {
+            display: block;
+            padding: 12px 30px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-retry:hover {
+            background-color: #8e0057;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(177, 0, 109, 0.3);
+        }
+
+        .link-login {
+            display: block;
+            margin-top: 25px;
+            color: #2c3e50;
+            font-size: 0.95rem;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .link-login:hover {
+            opacity: 0.8;
+        }
+
+        .link-login span { 
+            color: var(--primary-color); 
+            font-weight: 600; 
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="error-card">
+        <div class="icon-warning">!</div>
+        <h1>Ups... Algo ocurrió</h1>
+        <p>Parece que el <b>correo electrónico</b> o el <b>nombre de usuario</b> ya forman parte de nuestra comunidad.</p>
+        
+        <a href="register.html" class="btn-retry">Intentar con otros datos</a>
+        
+        <a href="login.html" class="link-login">
+            ¿Ya tienes cuenta? <span>Inicia sesión aquí</span>
+        </a>
+    </div>
+
+</body>
+</html>

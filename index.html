@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyla Donut's | Repostería Creativa</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos rápidos para que el Hero se vea increíble */
+        .brand-hero {
+            position: relative;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: url('../img/fondologo.png') center/cover no-repeat; /* Asegúrate de tener esta imagen */
+            color: white;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0, 0, 0, 0.4); /* Oscurece un poco la imagen para que el texto resalte */
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .brand-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-style: italic;
+            margin: 10px 0;
+        }
+
+        .brand-subtitle {
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.9rem;
+        }
+
+        .recipe-card h3 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            color: #2c3e50;
+            text-align: center; /* Reemplazo de <center> */
+            padding: 0 10px;
+        }
+
+        .main-header .logo h1 span {
+            color: #b1006d;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <h1>Kyla <span>Donut's</span></h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="register.html">Regístrate</a></li>
+                <li><a href="login.html" class="btn-login-nav">Iniciar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="brand-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="brand-subtitle"></p>
+            <h1 class="brand-title"></h1>
+            <p class="brand-tagline"></p>
+        </div>
+    </section>
+
+    <main class="recipe-grid">
+        <article class="recipe-card">
+            <div class="card-image">
+                <img src="../img/Sobre Nosotros.jpg" alt="Sobre Kyla Donut's">
+                <span class="tag">Nuestra Historia</span>
+            </div>
+            <div class="card-content">
+                <h3>Un emprendimiento creado para que toda la familia disfrute momentos especiales.</h3>
+            </div>
+        </article>
+
+        <article class="recipe-card">
+            <div class="card-image">
+                <img src="../img/tendencia.jpg" alt="Nuevos productos">
+                <span class="tag">Tendencia</span>
+            </div>
+            <div class="card-content">
+                <h3>¡Lo nuevo ha llegado! Prueba nuestros Alfajores y mini cookies artesanales.</h3>
+            </div>
+        </article>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-section brand-info">
+                <h3>Kyla <span>Donut's</span></h3>
+                <p>Repostería creativa y artesanal.</p>
+            </div>
+
+            <div class="footer-section contact-info">
+                <h4>Contacto Directo</h4>
+                <a href="https://wa.me/584244499320" class="whatsapp-link" target="_blank">
+                    <span>📱 WhatsApp:</span> +58 424-4499320
+                </a>
+            </div>
+
+            <div class="footer-section social-links">
+                <h4>Síguenos</h4>
+                <div class="social-icons">
+                    <p>📸 Instagram: <b>@Keinserling_yla</b></p>
+                    <p>🎵 TikTok: <b>@Kyladonuts10</b></p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kyla Donut's | Diseñado con pasión</p>
+        </div>
+    </footer>
+
+</body>
+</html>

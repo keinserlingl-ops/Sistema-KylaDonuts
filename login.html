@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión | Kyla Donut's</title>
+    <link rel="stylesheet" href="estilo1.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Ajuste rápido por si el CSS no carga el color corporativo */
+        :root { --primary-color: #b1006d; }
+        .btn-register { 
+            background-color: var(--primary-color); 
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .btn-register:hover { background-color: #8e0057; }
+        .error-msg {
+            color: #e74c3c;
+            background: #fdf2f2;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            text-align: center;
+            margin-bottom: 15px;
+            border: 1px solid #f5c6cb;
+        }
+    </style>
+</head>
+<body>
+    <div class="register-container">
+        <form action="procesar_login.php" method="POST" class="register-form">
+            <h2 class="form-title"><em>Bienvenido</em></h2>
+            <p class="form-subtitle">Ingresa tus datos para continuar.</p>
+
+            <div class="input-group">
+                <label for="identificador">Usuario o Correo Electrónico</label>
+                <input type="text" id="identificador" name="identificador" 
+                       placeholder="Ej: kylezama o correo@ejemplo.com" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Contraseña</label>
+                <input type="password" id="password" name="password" 
+                       placeholder="••••••••" required>
+            </div>
+
+            <button type="submit" class="btn-register">Entrar</button>
+            
+            <p class="footer-text">
+                ¿Aún no tienes cuenta? <a href="register.php">Regístrate aquí</a>
+            </p>
+        </form>
+    </div>
+</body>
+</html>
